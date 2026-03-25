@@ -1,18 +1,20 @@
-## Getting Started
+# Payroll Management System (Java)
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+## Features
+- Add / Remove Employees
+- Full-Time & Part-Time Employees
+- Salary Calculation
+- Bonus Management
+- Transaction History
+- Menu-driven CLI
 
-## Folder Structure
+## Concepts Used
+- OOP (Abstraction, Inheritance, Polymorphism)
+- Java Collections
+- Package Structure
 
-The workspace contains two folders by default, where:
+## How to Run
+cd src
+javac com/payroll/main/Main.java
+java com.payroll.main.Main
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
-
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
